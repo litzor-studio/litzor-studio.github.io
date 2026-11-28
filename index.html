@@ -73,6 +73,15 @@
   .go { font-weight: 700; color: var(--gold); }
   .note { color: var(--dim); font-size: 13px; }
   .soon { color: var(--dim); font-size: 15px; text-align: center; border: 1px dashed var(--line); border-radius: 16px; padding: 14px; }
+  /* Categories that are not open yet: dashed, dimmed, no link */
+  .doors-closed { display: grid; grid-template-columns: 1fr; gap: 16px; margin-bottom: 16px; }
+  @media (min-width: 640px) { .doors-closed { grid-template-columns: 1fr 1fr; } }
+  .svc-closed { display: flex; gap: 14px; align-items: flex-start; background: rgba(31,22,64,.55); border: 1px dashed rgba(255,255,255,.18); border-radius: 22px; padding: 18px 20px; color: var(--dim); }
+  .svc-closed h3 { font-size: 20px; margin: 0; color: #a9a2cf; }
+  .svc-closed p { margin: 8px 0 0; font-size: 15px; line-height: 1.45; }
+  .cl-ic { flex: none; width: 48px; height: 48px; border-radius: 14px; background: rgba(255,255,255,.06); display: flex; align-items: center; justify-content: center; color: #8d86b5; font-weight: 700; font-size: 19px; }
+  .cl-ic svg { width: 28px; height: 28px; }
+  .cl-tag { display: inline-block; margin-top: 6px; font-size: 12px; font-weight: 600; border: 1px solid rgba(255,255,255,.22); border-radius: 999px; padding: 2px 10px; color: #a9a2cf; }
 
   .values { display: grid; grid-template-columns: 1fr; gap: 12px; }
   @media (min-width: 640px) { .values { grid-template-columns: 1fr 1fr; } }
@@ -134,6 +143,26 @@
         <span class="go" data-i18n="see_apps">See all apps →</span>
       </div>
     </a>
+
+    <!-- Not open yet: same doors as github.com/litzor-studio. When a category opens, turn its box into an <a class="svc"> card like the two above. -->
+    <div class="doors-closed">
+      <div class="svc-closed">
+        <span class="cl-ic" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"><rect x="5" y="9" width="38" height="30" rx="6"/><line x1="5" y1="18" x2="43" y2="18"/><line x1="13" y1="26" x2="25" y2="26"/><line x1="13" y1="32" x2="35" y2="32"/></svg></span>
+        <div>
+          <h3 data-i18n="svc_h">Web services</h3>
+          <span class="cl-tag" data-i18n="not_open">Not open yet</span>
+          <p data-i18n="svc_p">This door opens when our first web service goes live.</p>
+        </div>
+      </div>
+      <div class="svc-closed">
+        <span class="cl-ic" aria-hidden="true">{ }</span>
+        <div>
+          <h3 data-i18n="oss_h">Open source</h3>
+          <span class="cl-tag" data-i18n="not_open">Not open yet</span>
+          <p data-i18n="oss_p">Tools and templates we build along the way will be published here.</p>
+        </div>
+      </div>
+    </div>
 
     <div class="soon" data-i18n="more">More games, apps and services are on the way.</div>
   </section>
