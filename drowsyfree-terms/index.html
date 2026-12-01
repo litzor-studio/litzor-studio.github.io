@@ -1,0 +1,821 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DrowsyFree — Terms of Service / 이용약관</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background: #0d1117;
+      color: #e6edf3;
+      line-height: 1.7;
+    }
+    header {
+      background: #161b22;
+      border-bottom: 1px solid #30363d;
+      padding: 20px 24px;
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+    header h1 {
+      font-size: 20px;
+      font-weight: 700;
+      color: #58a6ff;
+    }
+    header .badge {
+      font-size: 12px;
+      background: #1f6feb;
+      color: #fff;
+      padding: 2px 8px;
+      border-radius: 12px;
+    }
+    .lang-switch {
+      margin-left: auto;
+      display: flex;
+      gap: 8px;
+    }
+    .lang-switch button {
+      background: #21262d;
+      border: 1px solid #30363d;
+      color: #8b949e;
+      padding: 4px 12px;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 13px;
+    }
+    .lang-switch button.active {
+      background: #1f6feb;
+      border-color: #1f6feb;
+      color: #fff;
+    }
+    .container {
+      max-width: 760px;
+      margin: 40px auto;
+      padding: 0 24px 80px;
+    }
+    .effective {
+      font-size: 13px;
+      color: #8b949e;
+      margin-bottom: 32px;
+    }
+    .intro {
+      background: #161b22;
+      border: 1px solid #30363d;
+      border-left: 3px solid #58a6ff;
+      border-radius: 6px;
+      padding: 16px 20px;
+      margin-bottom: 40px;
+      color: #c9d1d9;
+    }
+    .safety {
+      background: #2d1a0e;
+      border: 1px solid #6d3d12;
+      border-left: 3px solid #d29922;
+      border-radius: 6px;
+      padding: 16px 20px;
+      margin-bottom: 40px;
+      color: #f0d9a8;
+    }
+    .safety strong { color: #ffd98a; }
+    section {
+      margin-bottom: 36px;
+    }
+    section h2 {
+      font-size: 17px;
+      font-weight: 700;
+      color: #58a6ff;
+      margin-bottom: 16px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid #21262d;
+    }
+    .item {
+      background: #161b22;
+      border: 1px solid #30363d;
+      border-radius: 6px;
+      padding: 14px 18px;
+      margin-bottom: 10px;
+    }
+    .item h3 {
+      font-size: 14px;
+      font-weight: 600;
+      color: #e6edf3;
+      margin-bottom: 6px;
+    }
+    .item p, .item li {
+      font-size: 14px;
+      color: #8b949e;
+    }
+    .item ul { margin: 6px 0 0 18px; }
+    .item li { margin-bottom: 4px; }
+    .text-body {
+      font-size: 14px;
+      color: #8b949e;
+      white-space: pre-line;
+    }
+    table.info {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 14px;
+    }
+    table.info th, table.info td {
+      border: 1px solid #30363d;
+      padding: 9px 12px;
+      text-align: left;
+      vertical-align: top;
+    }
+    table.info th {
+      background: #161b22;
+      color: #c9d1d9;
+      font-weight: 600;
+      width: 38%;
+    }
+    table.info td { color: #8b949e; }
+    .todo {
+      color: #ffab70;
+      background: #3a2410;
+      border: 1px dashed #8a5a22;
+      border-radius: 4px;
+      padding: 1px 6px;
+      font-size: 13px;
+    }
+    footer {
+      background: #161b22;
+      border: 1px solid #30363d;
+      border-radius: 6px;
+      padding: 16px 20px;
+      font-size: 13px;
+      color: #8b949e;
+      font-style: italic;
+      margin-top: 40px;
+    }
+    a { color: #58a6ff; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .lang-content { display: none; }
+    .lang-content.visible { display: block; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>DrowsyFree</h1>
+    <span class="badge">Terms of Service</span>
+    <div class="lang-switch">
+      <button class="active" onclick="switchLang('en')">English</button>
+      <button onclick="switchLang('ko')">한국어</button>
+    </div>
+  </header>
+
+  <div class="container">
+
+    <!-- ===== ENGLISH ===== -->
+    <div id="en" class="lang-content visible">
+      <p class="effective">Effective Date: December 2, 2026 · Last updated: December 2, 2026</p>
+
+      <div class="intro">
+        These Terms of Service (the "Terms") govern your use of the DrowsyFree mobile application
+        (the "App"), provided by Litzor Studio ("we", "us"). By downloading, subscribing to, or
+        using the App, you agree to these Terms. If you do not agree, do not use the App.
+      </div>
+
+      <div class="safety">
+        <strong>⚠️ Read this first — this is a safety-critical limitation.</strong><br />
+        DrowsyFree is a <strong>driver-assistance aid, not a safety system</strong>. It cannot
+        detect every instance of drowsiness, and it will fail in some conditions — including low
+        light, strong backlight, certain eyewear, an unstable or poorly positioned phone mount, a
+        partially covered face, and camera or device malfunction. <strong>Never rely on the App to
+        keep you awake.</strong> If you feel drowsy, stop driving and rest. You, the driver, remain
+        solely and fully responsible for the safe operation of your vehicle at all times.
+      </div>
+
+      <section>
+        <h2>1. Provider Information</h2>
+        <div class="item">
+          <table class="info">
+            <tr><th>Service name</th><td>DrowsyFree (package: studio.litzor.drowsyfree)</td></tr>
+            <tr><th>Provider</th><td>Litzor Studio</td></tr>
+            <tr><th>Business registration details</th><td>Litzor Studio is in the process of converting to a business (organization) developer account. The registered trade name, business registration number, e-commerce registration number, and registered address will be published on this page once that conversion is complete. Until then, please use the contact address below for any enquiry.</td></tr>
+            <tr><th>Contact</th><td>ad.pyeon@gmail.com</td></tr>
+          </table>
+        </div>
+      </section>
+
+      <section>
+        <h2>2. What the App Does — and What It Does Not Do</h2>
+        <div class="item">
+          <h3>What it does</h3>
+          <p>
+            The App uses your device's front camera to estimate signs of drowsiness — eye closure
+            duration, blink patterns, and yawning — and sounds an alert when those signs are
+            detected. Face analysis runs entirely on your device. Camera images are processed in
+            real time and discarded; they are never uploaded to our servers. See our
+            <a href="../drowsyfree-privacy-policy/">Privacy Policy</a>.
+          </p>
+        </div>
+        <div class="item">
+          <h3>What it does not do</h3>
+          <ul>
+            <li>It does not guarantee detection of drowsiness, microsleep, or loss of consciousness.</li>
+            <li>It does not control, brake, steer, or otherwise intervene in your vehicle.</li>
+            <li>It is not a medical device and does not diagnose, treat, or monitor any medical condition, including sleep disorders.</li>
+            <li>It is not certified to any automotive, functional-safety, or medical standard.</li>
+          </ul>
+        </div>
+        <div class="item">
+          <h3>Known limitations you accept</h3>
+          <p>
+            Detection accuracy depends on physical conditions outside our control. Accuracy is
+            materially reduced in darkness, with glasses or sunglasses, when the mount vibrates,
+            and when the phone is mounted low so that the camera looks up at your face. The App
+            displays mounting and calibration guidance; accuracy claims assume you follow it.
+          </p>
+        </div>
+      </section>
+
+      <section>
+        <h2>3. Your Responsibilities as a Driver</h2>
+        <div class="item">
+          <p>You agree that:</p>
+          <ul>
+            <li>You hold a valid driver's licence and comply with all traffic laws where you drive.</li>
+            <li>You will mount and calibrate the device as instructed in the App before driving, and will not set up, configure, or operate the App while the vehicle is moving.</li>
+            <li>You will mount the device so that it does not obstruct your view, interfere with vehicle controls or airbags, or violate local law on in-vehicle device mounting.</li>
+            <li>You will stop and rest when you feel drowsy, regardless of whether the App has alerted you.</li>
+            <li>You will not use the App as a reason to drive while tired, to extend driving hours, or to drive when you otherwise would not.</li>
+            <li>You will not use the App for commercial fleet driver monitoring, employee surveillance, or any use requiring regulatory certification, unless separately agreed with us in writing.</li>
+          </ul>
+        </div>
+        <div class="item">
+          <h3>Pre-use acknowledgement</h3>
+          <p>
+            Before first use, the App requires you to read a safety disclaimer and complete a short
+            safety quiz. Completing them confirms that you understand the App's limitations. The
+            App will not operate until you do.
+          </p>
+        </div>
+      </section>
+
+      <section>
+        <h2>4. Eligibility</h2>
+        <div class="item">
+          <p>
+            The App is intended for licensed drivers aged 14 or older. It is not directed at
+            children under 14, and we do not knowingly provide the service to them. If you are a
+            minor under the age of majority where you live, you may use the App only with the
+            consent of a parent or legal guardian, who accepts these Terms on your behalf.
+          </p>
+        </div>
+      </section>
+
+      <section>
+        <h2>5. Account</h2>
+        <div class="item">
+          <p>
+            The App offers sign-in with your Google account. You are responsible for keeping access
+            to that account secure. You may delete your account from within the App; deletion
+            removes the account record we hold, but does not by itself cancel a subscription
+            purchased through Google Play (see Section 7).
+          </p>
+        </div>
+      </section>
+
+      <section>
+        <h2>6. Subscription, Free Trial, and Billing</h2>
+        <div class="item">
+          <h3>The App requires a subscription</h3>
+          <p>
+            DrowsyFree is a paid app with a free trial period. Detection features are available
+            only during an active free trial or paid subscription. There is no permanently free
+            tier.
+          </p>
+        </div>
+        <div class="item">
+          <h3>Plans and price</h3>
+          <p>
+            Monthly and annual plans are offered. The price, currency, and tax treatment that apply
+            to you are those shown in Google Play at the moment of purchase. Prices may change for
+            future billing periods; where required by law or by Google Play's rules, you will be
+            notified in advance and given the opportunity to cancel before the new price takes
+            effect.
+          </p>
+        </div>
+        <div class="item">
+          <h3>Free trial</h3>
+          <p>
+            A 3-day free trial is offered to new subscribers. Unless you cancel before the trial
+            ends, the subscription converts automatically to a paid subscription and the first
+            billing period is charged. Trial eligibility and the exact terms shown at purchase are
+            administered by Google Play and are limited to one trial per account; we may change or
+            withdraw the trial offer for future subscribers.
+          </p>
+        </div>
+        <div class="item">
+          <h3>Automatic renewal</h3>
+          <p>
+            Subscriptions renew automatically at the end of each billing period, and your payment
+            method is charged, until you cancel. Payment is collected by Google Play under
+            <a href="https://play.google.com/intl/en/about/play-terms/" target="_blank" rel="noopener">Google Play's Terms of Service</a>;
+            we do not receive or store your payment card details.
+          </p>
+        </div>
+      </section>
+
+      <section>
+        <h2>7. Cancellation and Refunds</h2>
+        <div class="item">
+          <h3>How to cancel</h3>
+          <p>
+            Cancel at any time in Google Play → Payments &amp; subscriptions → Subscriptions, or at
+            <a href="https://play.google.com/store/account/subscriptions" target="_blank" rel="noopener">play.google.com/store/account/subscriptions</a>.
+            Uninstalling the App does not cancel a subscription. Cancellation takes effect at the
+            end of the current billing period; you keep access until then, and no further charges
+            are made.
+          </p>
+        </div>
+        <div class="item">
+          <h3>Refunds</h3>
+          <p>
+            Because purchases are processed by Google Play, refund requests are handled in the first
+            instance under Google Play's refund policy. You may also contact us at
+            ad.pyeon@gmail.com and we will review your request and cooperate with Google where a
+            refund is due. Nothing here limits refund or cancellation rights you have under
+            mandatory consumer law.
+          </p>
+        </div>
+        <div class="item">
+          <h3>Statutory withdrawal rights</h3>
+          <p>
+            If you are a consumer in the EEA or the UK, you normally have 14 days to withdraw from a
+            digital services contract. That right is lost once performance has begun with your prior
+            express consent and your acknowledgement that you lose the right — which is what
+            starting the service does. If you are a consumer in the Republic of Korea, your
+            withdrawal rights under the Act on Consumer Protection in Electronic Commerce apply,
+            subject to the statutory exceptions for digital content whose provision has already
+            begun.
+          </p>
+        </div>
+      </section>
+
+      <section>
+        <h2>8. Acceptable Use</h2>
+        <div class="item">
+          <p>You must not:</p>
+          <ul>
+            <li>reverse engineer, decompile, or attempt to extract the App's source code or detection models, except to the extent that applicable law expressly permits it;</li>
+            <li>circumvent the subscription, trial, or licence checks, or use modified or repackaged builds of the App;</li>
+            <li>copy, resell, sublicense, rent, or redistribute the App or its assets (including audio alerts and artwork);</li>
+            <li>use the App to monitor another person without that person's knowledge and consent;</li>
+            <li>interfere with the App's operation or with our or Google's systems, or use automated means to access them.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section>
+        <h2>9. Intellectual Property</h2>
+        <div class="item">
+          <p>
+            The App, its code, interface, audio alerts, artwork, and the Litzor Studio and
+            DrowsyFree names and logos are owned by us or our licensors. We grant you a personal,
+            non-exclusive, non-transferable, revocable licence to install and use the App on devices
+            you control, for your own non-commercial use, for as long as your subscription is
+            active. No other rights are granted. Third-party components are used under their own
+            licences.
+          </p>
+        </div>
+      </section>
+
+      <section>
+        <h2>10. Changes to the App</h2>
+        <div class="item">
+          <p>
+            We may update, change, or discontinue features, and we may stop supporting older
+            operating-system or device versions. We will not remove a material feature you are
+            paying for without notice; if we discontinue the App or a material paid feature during a
+            period you have paid for, you may cancel and request a pro-rata refund for the unused
+            remainder. Updates may be required for the App to keep working.
+          </p>
+        </div>
+      </section>
+
+      <section>
+        <h2>11. Disclaimer of Warranties</h2>
+        <div class="item">
+          <p>
+            Except for warranties that cannot be excluded under applicable law, the App is provided
+            "as is" and "as available". We do not warrant that detection will be accurate, timely,
+            or uninterrupted, that the App will work on every device, or that it will prevent any
+            accident, injury, or loss. We do not warrant operation when the device is overheating,
+            low on battery, running other camera applications, or mounted contrary to the in-app
+            guidance.
+          </p>
+        </div>
+      </section>
+
+      <section>
+        <h2>12. Limitation of Liability</h2>
+        <div class="item">
+          <h3>What is not limited</h3>
+          <p>
+            Nothing in these Terms limits or excludes our liability for death or personal injury
+            caused by our wilful misconduct or gross negligence, for fraud, or for any other
+            liability that cannot be limited or excluded under the law that applies to you. If you
+            are a consumer, your mandatory statutory rights are unaffected by this Section.
+          </p>
+        </div>
+        <div class="item">
+          <h3>What is limited</h3>
+          <p>
+            Subject to the paragraph above, we are not liable for indirect, incidental, special, or
+            consequential loss, or for loss of profit, data, or goodwill. In particular, we are not
+            liable for a failure of the App to detect drowsiness, or for an alert that is late,
+            missed, or not heard. Our total aggregate liability arising out of or relating to the
+            App is limited to the greater of the amount you paid us for the App in the 12 months
+            before the event giving rise to the claim, or USD 100.
+          </p>
+        </div>
+      </section>
+
+      <section>
+        <h2>13. Termination</h2>
+        <div class="item">
+          <p>
+            You may stop using the App and cancel your subscription at any time. We may suspend or
+            terminate your access if you materially breach these Terms — in particular Section 8 —
+            or where required by law or by Google Play's policies. Where we terminate without cause
+            during a paid period, we will refund the unused remainder on a pro-rata basis. Sections
+            9, 11, 12, and 14 survive termination.
+          </p>
+        </div>
+      </section>
+
+      <section>
+        <h2>14. Governing Law and Disputes</h2>
+        <div class="item">
+          <p>
+            These Terms are governed by the laws of the Republic of Korea. If you are a consumer,
+            this does not deprive you of the protection of the mandatory consumer law of your
+            country of residence, and you may bring proceedings in the courts of your place of
+            residence. We will try to resolve any complaint informally first — please write to
+            ad.pyeon@gmail.com.
+          </p>
+        </div>
+      </section>
+
+      <section>
+        <h2>15. Changes to These Terms</h2>
+        <div class="item">
+          <p>
+            We may amend these Terms. We will post the updated version at this address and show the
+            new effective date. Where a change is material or unfavourable to you, we will give at
+            least 30 days' prior notice through an in-app notice or an App update, and the change
+            will not apply retroactively to a billing period already paid. If you do not accept a
+            change, cancel before it takes effect; continued use after that date means you accept
+            it.
+          </p>
+        </div>
+      </section>
+
+      <section>
+        <h2>16. Contact</h2>
+        <div class="item">
+          <p>
+            Litzor Studio · ad.pyeon@gmail.com<br />
+            <a href="https://litzor-studio.github.io/apps/">litzor-studio.github.io/apps</a> ·
+            <a href="../drowsyfree-privacy-policy/">Privacy Policy</a>
+          </p>
+        </div>
+      </section>
+
+      <footer>
+        ⚠️ DrowsyFree is an assistive tool that detects signs of drowsiness while driving and
+        provides alerts. It does not guarantee detection of all drowsiness situations. Final
+        responsibility for safe driving rests with the driver.
+      </footer>
+    </div>
+
+    <!-- ===== 한국어 ===== -->
+    <div id="ko" class="lang-content">
+      <p class="effective">시행일: 2026년 12월 2일 · 최종 수정: 2026년 12월 2일</p>
+
+      <div class="intro">
+        본 이용약관(이하 "약관")은 Litzor Studio(이하 "회사")가 제공하는 DrowsyFree 모바일
+        애플리케이션(이하 "앱")의 이용 조건을 정합니다. 앱을 내려받거나 구독하거나 이용하면
+        본 약관에 동의한 것으로 봅니다. 동의하지 않으시면 앱을 이용하지 마십시오.
+      </div>
+
+      <div class="safety">
+        <strong>⚠️ 가장 먼저 읽어 주십시오 — 안전과 직결된 한계입니다.</strong><br />
+        DrowsyFree는 <strong>운전 보조 수단이며 안전 장치가 아닙니다</strong>. 모든 졸음을
+        감지할 수 없고, 어두운 환경, 강한 역광, 일부 안경·선글라스, 흔들리거나 잘못된 위치의
+        거치, 얼굴이 가려진 상태, 카메라·기기 오작동 등의 조건에서는 감지에 실패합니다.
+        <strong>앱이 깨워 줄 것이라고 믿고 운전하지 마십시오.</strong> 졸음이 느껴지면 운전을
+        멈추고 휴식하십시오. 차량의 안전한 운행에 대한 책임은 언제나 전적으로 운전자에게
+        있습니다.
+      </div>
+
+      <section>
+        <h2>1. 사업자 정보</h2>
+        <div class="item">
+          <table class="info">
+            <tr><th>서비스명</th><td>DrowsyFree (패키지: studio.litzor.drowsyfree)</td></tr>
+            <tr><th>제공자</th><td>Litzor Studio</td></tr>
+            <tr><th>사업자 등록 정보</th><td>Litzor Studio는 현재 사업자(조직) 개발자 계정으로 전환하는 절차를 진행하고 있습니다. 상호, 사업자등록번호, 통신판매업 신고번호, 주소는 전환이 완료되는 시점에 본 페이지에 게시합니다. 그 전까지는 아래 문의 주소로 연락해 주십시오.</td></tr>
+            <tr><th>문의</th><td>ad.pyeon@gmail.com</td></tr>
+          </table>
+        </div>
+      </section>
+
+      <section>
+        <h2>2. 앱이 하는 일과 하지 않는 일</h2>
+        <div class="item">
+          <h3>하는 일</h3>
+          <p>
+            앱은 기기의 전면 카메라로 졸음 징후(눈 감김 지속 시간, 깜빡임 양상, 하품)를 추정하고,
+            해당 징후가 감지되면 경고음을 울립니다. 얼굴 분석은 전부 기기 안에서 처리됩니다.
+            카메라 영상은 실시간으로 처리된 뒤 폐기되며 회사 서버로 전송되지 않습니다. 자세한
+            내용은 <a href="../drowsyfree-privacy-policy/">개인정보 처리방침</a>을 참고하십시오.
+          </p>
+        </div>
+        <div class="item">
+          <h3>하지 않는 일</h3>
+          <ul>
+            <li>졸음·순간 수면(마이크로슬립)·의식 상실의 감지를 보장하지 않습니다.</li>
+            <li>차량을 제어하지 않습니다. 제동·조향 등 어떤 개입도 하지 않습니다.</li>
+            <li>의료기기가 아니며, 수면장애를 포함한 어떤 질병도 진단·치료·감시하지 않습니다.</li>
+            <li>자동차 안전, 기능안전, 의료 관련 어떤 인증도 받지 않았습니다.</li>
+          </ul>
+        </div>
+        <div class="item">
+          <h3>이용자가 인지하고 동의하는 한계</h3>
+          <p>
+            감지 정확도는 회사가 통제할 수 없는 물리적 조건에 좌우됩니다. 어두운 곳, 안경·선글라스
+            착용, 거치대 진동, 그리고 스마트폰을 낮게 거치해 카메라가 얼굴을 올려다보는 각도에서는
+            정확도가 뚜렷하게 떨어집니다. 앱은 거치·보정 안내를 제공하며, 정확도에 관한 모든
+            설명은 그 안내를 따른 상태를 전제로 합니다.
+          </p>
+        </div>
+      </section>
+
+      <section>
+        <h2>3. 운전자의 의무</h2>
+        <div class="item">
+          <p>이용자는 다음에 동의합니다.</p>
+          <ul>
+            <li>유효한 운전면허를 보유하고 운전지 국가·지역의 교통법규를 준수합니다.</li>
+            <li>운전 전에 앱의 안내에 따라 거치·보정을 완료하며, 차량이 움직이는 중에는 앱을 설치·설정·조작하지 않습니다.</li>
+            <li>시야를 가리지 않고, 차량 조작 장치나 에어백을 방해하지 않으며, 차내 기기 거치에 관한 현지 법규를 위반하지 않는 위치에 거치합니다.</li>
+            <li>앱의 경고 여부와 무관하게, 졸음이 느껴지면 운전을 멈추고 휴식합니다.</li>
+            <li>앱이 있다는 이유로 피곤한 상태에서 운전하거나 운전 시간을 늘리지 않습니다.</li>
+            <li>회사와 별도의 서면 합의 없이, 사업용 차량 운전자 관리·근로자 감시 등 규제 인증이 필요한 용도로 사용하지 않습니다.</li>
+          </ul>
+        </div>
+        <div class="item">
+          <h3>사용 전 확인 절차</h3>
+          <p>
+            앱은 최초 실행 시 면책 고지를 읽고 짧은 안전 퀴즈를 통과하도록 요구합니다. 이를
+            완료하면 앱의 한계를 이해했음을 확인한 것으로 봅니다. 완료 전에는 앱이 동작하지
+            않습니다.
+          </p>
+        </div>
+      </section>
+
+      <section>
+        <h2>4. 이용 자격</h2>
+        <div class="item">
+          <p>
+            앱은 만 14세 이상의 운전면허 보유자를 대상으로 합니다. 만 14세 미만 아동을 대상으로
+            하지 않으며, 알면서 서비스를 제공하지 않습니다. 거주지 법령상 미성년자인 경우에는
+            법정대리인의 동의를 받아야 하며, 법정대리인이 본 약관에 동의한 것으로 봅니다.
+          </p>
+        </div>
+      </section>
+
+      <section>
+        <h2>5. 계정</h2>
+        <div class="item">
+          <p>
+            앱은 Google 계정 로그인을 제공합니다. 해당 계정의 접근 관리 책임은 이용자에게
+            있습니다. 앱 내에서 계정을 삭제할 수 있으며, 삭제 시 회사가 보유한 계정 기록은
+            지워집니다. 다만 계정 삭제만으로 Google Play에서 구매한 구독이 해지되지는 않습니다
+            (제7조 참조).
+          </p>
+        </div>
+      </section>
+
+      <section>
+        <h2>6. 구독·무료 체험·결제</h2>
+        <div class="item">
+          <h3>앱 이용에는 구독이 필요합니다</h3>
+          <p>
+            DrowsyFree는 무료 체험 기간이 있는 유료 앱입니다. 감지 기능은 무료 체험 중 또는 유료
+            구독이 유효한 동안에만 이용할 수 있으며, 영구 무료 요금제는 없습니다.
+          </p>
+        </div>
+        <div class="item">
+          <h3>요금제와 가격</h3>
+          <p>
+            월간·연간 요금제를 제공합니다. 적용되는 가격·통화·세금은 구매 시점에 Google Play에
+            표시된 내용을 따릅니다. 향후 결제 주기의 가격은 변경될 수 있으며, 법령 또는 Google
+            Play 정책이 요구하는 경우 변경 전에 안내하고 새 가격이 적용되기 전에 해지할 기회를
+            드립니다.
+          </p>
+        </div>
+        <div class="item">
+          <h3>무료 체험</h3>
+          <p>
+            신규 구독자에게 3일 무료 체험을 제공합니다. 체험 종료 전에 해지하지 않으면 자동으로
+            유료 구독으로 전환되어 첫 결제 주기 요금이 청구됩니다. 체험 자격과 구매 시 표시되는
+            구체적 조건은 Google Play가 관리하며 계정당 1회로 제한됩니다. 회사는 향후 가입자에
+            대한 체험 제공을 변경하거나 중단할 수 있습니다.
+          </p>
+        </div>
+        <div class="item">
+          <h3>자동 갱신</h3>
+          <p>
+            구독은 해지하지 않는 한 각 결제 주기가 끝날 때 자동으로 갱신되고 등록된 결제수단으로
+            청구됩니다. 결제는
+            <a href="https://play.google.com/intl/ko/about/play-terms/" target="_blank" rel="noopener">Google Play 서비스 약관</a>에
+            따라 Google Play가 처리하며, 회사는 이용자의 카드 정보를 받거나 저장하지 않습니다.
+          </p>
+        </div>
+      </section>
+
+      <section>
+        <h2>7. 해지와 환불</h2>
+        <div class="item">
+          <h3>해지 방법</h3>
+          <p>
+            Google Play → 결제 및 정기결제 → 정기결제, 또는
+            <a href="https://play.google.com/store/account/subscriptions" target="_blank" rel="noopener">play.google.com/store/account/subscriptions</a>
+            에서 언제든지 해지할 수 있습니다. 앱을 삭제해도 구독은 해지되지 않습니다. 해지는 현재
+            결제 주기가 끝날 때 효력이 발생하며, 그때까지는 계속 이용할 수 있고 이후 추가 청구는
+            없습니다.
+          </p>
+        </div>
+        <div class="item">
+          <h3>환불</h3>
+          <p>
+            결제를 Google Play가 처리하므로 환불 요청은 우선 Google Play 환불 정책에 따라
+            처리됩니다. ad.pyeon@gmail.com 으로 연락하시면 회사가 요청 내용을 검토하고, 환불 사유가
+            인정되는 경우 Google과 협조합니다. 본 조항은 강행 소비자법령에 따른 환불·해지 권리를
+            제한하지 않습니다.
+          </p>
+        </div>
+        <div class="item">
+          <h3>법정 청약철회권</h3>
+          <p>
+            대한민국 소비자에게는 「전자상거래 등에서의 소비자보호에 관한 법률」에 따른 청약철회권이
+            적용되며, 이미 제공이 개시된 디지털 콘텐츠에 관한 같은 법의 예외 규정이 함께
+            적용됩니다. EEA·영국 소비자에게는 디지털 서비스 계약에 대해 통상 14일의 철회권이
+            있으나, 사전 명시적 동의와 철회권 상실에 대한 확인 아래 서비스 제공이 개시되면 그
+            권리는 소멸합니다. 서비스 이용 개시가 그 동의에 해당합니다.
+          </p>
+        </div>
+      </section>
+
+      <section>
+        <h2>8. 금지 행위</h2>
+        <div class="item">
+          <p>이용자는 다음 행위를 하지 않습니다.</p>
+          <ul>
+            <li>관련 법령이 명시적으로 허용하는 범위를 넘어 앱을 역설계·역컴파일하거나 소스코드·감지 모델을 추출하려는 행위</li>
+            <li>구독·체험·라이선스 확인을 우회하거나, 변조·재패키징된 앱을 이용하는 행위</li>
+            <li>앱 또는 그 자산(경고음·그래픽 포함)을 복제·재판매·재실시권 부여·대여·재배포하는 행위</li>
+            <li>타인이 알지 못하거나 동의하지 않은 상태에서 그 사람을 감시하는 용도로 이용하는 행위</li>
+            <li>앱의 동작, 회사 또는 Google의 시스템을 방해하거나 자동화된 수단으로 접근하는 행위</li>
+          </ul>
+        </div>
+      </section>
+
+      <section>
+        <h2>9. 지식재산권</h2>
+        <div class="item">
+          <p>
+            앱과 그 코드·화면·경고음·그래픽, 그리고 Litzor Studio 및 DrowsyFree 명칭과 로고에 관한
+            권리는 회사 또는 회사의 라이선서에게 있습니다. 회사는 구독이 유효한 동안 이용자가
+            관리하는 기기에 앱을 설치하여 개인적·비상업적으로 이용할 수 있는, 양도 불가하고
+            비독점적이며 철회 가능한 이용권을 부여합니다. 그 밖의 권리는 부여되지 않습니다.
+            제3자 구성요소는 각자의 라이선스에 따라 이용됩니다.
+          </p>
+        </div>
+      </section>
+
+      <section>
+        <h2>10. 앱의 변경</h2>
+        <div class="item">
+          <p>
+            회사는 기능을 추가·변경·중단할 수 있고, 구형 운영체제·기기에 대한 지원을 종료할 수
+            있습니다. 다만 이용자가 대가를 지불하고 있는 주요 기능을 사전 통지 없이 제거하지
+            않습니다. 이용자가 결제한 기간 중에 앱 또는 주요 유료 기능을 중단하는 경우, 이용자는
+            해지하고 남은 기간에 대해 비례 환불을 요청할 수 있습니다. 앱이 계속 동작하기 위해
+            업데이트가 필요할 수 있습니다.
+          </p>
+        </div>
+      </section>
+
+      <section>
+        <h2>11. 보증의 부인</h2>
+        <div class="item">
+          <p>
+            관련 법령상 배제할 수 없는 보증을 제외하고, 앱은 "있는 그대로", "이용 가능한 상태로"
+            제공됩니다. 회사는 감지가 정확하거나 적시에 이루어지거나 중단 없이 작동한다는 점,
+            모든 기기에서 동작한다는 점, 또는 어떤 사고·부상·손실을 방지한다는 점을 보증하지
+            않습니다. 기기가 과열된 경우, 배터리가 부족한 경우, 다른 카메라 앱이 실행 중인 경우,
+            앱 내 안내와 다르게 거치된 경우의 동작도 보증하지 않습니다.
+          </p>
+        </div>
+      </section>
+
+      <section>
+        <h2>12. 책임의 제한</h2>
+        <div class="item">
+          <h3>제한되지 않는 책임</h3>
+          <p>
+            본 약관의 어떤 조항도 회사의 고의 또는 중대한 과실로 인한 사망·신체 상해에 대한 책임,
+            사기에 대한 책임, 그 밖에 이용자에게 적용되는 법률상 제한·배제할 수 없는 책임을
+            제한하거나 배제하지 않습니다. 이용자가 소비자인 경우 강행 법규에 따른 권리는 본
+            조항의 영향을 받지 않습니다.
+          </p>
+        </div>
+        <div class="item">
+          <h3>제한되는 책임</h3>
+          <p>
+            위 항을 전제로, 회사는 간접손해·부수적 손해·특별손해·결과적 손해, 영업이익·데이터·
+            영업권의 손실에 대하여 책임을 지지 않습니다. 특히 앱이 졸음을 감지하지 못한 경우,
+            경고가 늦게 울린 경우, 울리지 않은 경우, 또는 이용자가 듣지 못한 경우에 대하여 책임을
+            지지 않습니다. 앱과 관련한 회사의 총 누적 책임은 청구 원인이 발생한 시점으로부터
+            직전 12개월간 이용자가 회사에 지급한 금액 또는 100 미국달러 중 큰 금액을 한도로
+            합니다.
+          </p>
+        </div>
+      </section>
+
+      <section>
+        <h2>13. 이용 종료</h2>
+        <div class="item">
+          <p>
+            이용자는 언제든지 이용을 중단하고 구독을 해지할 수 있습니다. 회사는 이용자가 본 약관
+            (특히 제8조)을 중대하게 위반한 경우, 또는 법령·Google Play 정책이 요구하는 경우 이용을
+            정지하거나 종료할 수 있습니다. 회사가 이용자의 귀책 없이 결제 기간 중 이용을 종료하는
+            경우 남은 기간을 비례 환불합니다. 제9조·제11조·제12조·제14조는 종료 후에도 효력이
+            유지됩니다.
+          </p>
+        </div>
+      </section>
+
+      <section>
+        <h2>14. 준거법과 분쟁 해결</h2>
+        <div class="item">
+          <p>
+            본 약관은 대한민국 법을 준거법으로 합니다. 이용자가 소비자인 경우 이로 인해 거주국
+            강행 소비자법의 보호를 잃지 않으며, 거주지 법원에 소를 제기할 수 있습니다. 회사는
+            먼저 협의로 해결하고자 하므로, 불만이 있으시면 ad.pyeon@gmail.com 으로 연락해
+            주십시오.
+          </p>
+        </div>
+      </section>
+
+      <section>
+        <h2>15. 약관의 변경</h2>
+        <div class="item">
+          <p>
+            회사는 본 약관을 변경할 수 있습니다. 변경된 약관은 본 주소에 게시하고 새 시행일을
+            표시합니다. 변경이 중대하거나 이용자에게 불리한 경우에는 앱 내 공지 또는 앱 업데이트를
+            통해 최소 30일 전에 사전 통지하며, 이미 결제가 완료된 기간에는 소급 적용하지
+            않습니다. 변경에 동의하지 않으시면 시행일 전에 해지하시고, 시행일 이후 계속 이용하면
+            변경에 동의한 것으로 봅니다.
+          </p>
+        </div>
+      </section>
+
+      <section>
+        <h2>16. 문의</h2>
+        <div class="item">
+          <p>
+            Litzor Studio · ad.pyeon@gmail.com<br />
+            <a href="https://litzor-studio.github.io/apps/">litzor-studio.github.io/apps</a> ·
+            <a href="../drowsyfree-privacy-policy/">개인정보 처리방침</a>
+          </p>
+        </div>
+      </section>
+
+      <footer>
+        ⚠️ DrowsyFree는 운전 중 졸음 징후를 감지하여 경고를 제공하는 보조 도구입니다. 모든 졸음
+        상황을 감지한다고 보장하지 않습니다. 안전 운전의 최종 책임은 운전자에게 있습니다.
+      </footer>
+    </div>
+
+  </div>
+
+  <script>
+    function switchLang(lang) {
+      document.querySelectorAll('.lang-content').forEach(el => el.classList.remove('visible'));
+      document.getElementById(lang).classList.add('visible');
+      document.querySelectorAll('.lang-switch button').forEach(btn => btn.classList.remove('active'));
+      event.target.classList.add('active');
+    }
+  </script>
+</body>
+</html>
